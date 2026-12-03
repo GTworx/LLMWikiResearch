@@ -8,3 +8,5 @@ next-env.d.ts
 crm-data/
 MyCRM/
 .DS_Store
+# Obsidian per-machine state (lists recently opened files)
+.obsidian/workspace*.json
